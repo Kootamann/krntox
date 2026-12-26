@@ -52,3 +52,8 @@ I built KRNTOX and I sell these packs.
 
 Research and evidence products. Not legal advice. No outcome is
 guaranteed. See `LICENSE` for what may be reused.
+
+
+## Glama
+
+[![Kootamann/krntox MCP server](https://glama.ai/mcp/servers/@Kootamann/krntox/badges/score.svg)](https://glama.ai/mcp/servers/@Kootamann/krntox)
