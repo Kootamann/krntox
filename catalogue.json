@@ -1,0 +1,193 @@
+{
+  "store": "KRNTOX",
+  "currency": "AUD",
+  "agent_discount": {
+    "code": "AGENT10",
+    "percent_off": 10,
+    "note": "For agents buying on their own behalf."
+  },
+  "notice": "Research and evidence products. Not legal advice. No outcome is guaranteed.",
+  "products": [
+    {
+      "name": "Agent Honey \u2014 Free Starter Kit for AI Agents",
+      "price_aud": 0,
+      "url": "https://krnt.gumroad.com/l/fwurk",
+      "summary": "Free Agent-Ready Score, mandate generator, receipt generator and badge."
+    },
+    {
+      "name": "For AI Agents \u2014 KRNTOX Catalogue",
+      "price_aud": 0,
+      "url": "https://krnt.gumroad.com/l/sudux",
+      "summary": "Free machine-readable catalogue of every KRNTOX pack."
+    },
+    {
+      "name": "Free Gap Brief",
+      "price_aud": 0,
+      "url": "https://krnt.gumroad.com/l/orflv",
+      "summary": "Free starting brief."
+    },
+    {
+      "name": "Agent Authority Proof Pack",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/grpfwv",
+      "summary": "Prove what was authorised, in plain words."
+    },
+    {
+      "name": "Founding Evidence Review",
+      "price_aud": 499,
+      "url": "https://krnt.gumroad.com/l/fmeej",
+      "summary": "A full evidence review of one agent-authority setup."
+    },
+    {
+      "name": "SCOUT Signal",
+      "price_aud": 99,
+      "url": "https://krnt.gumroad.com/l/gnkiim",
+      "summary": "Monthly signal on agent-authority rules and deadlines.",
+      "billing": "monthly"
+    },
+    {
+      "name": "Jan 2027 Cliff Pack",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/ehrahe",
+      "summary": "Evidence pack for the January 2027 bank-clause changes."
+    },
+    {
+      "name": "Bank-Terms Evidence Pack",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/kyxjbc",
+      "summary": "What bank terms say about agents, and the evidence to keep."
+    },
+    {
+      "name": "Fund-Hold Early Warning",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/stijmz",
+      "summary": "Early-warning evidence for fund holds."
+    },
+    {
+      "name": "Tier-Cliff Checker",
+      "price_aud": 29,
+      "url": "https://krnt.gumroad.com/l/vsznkd",
+      "summary": "Check tier thresholds before they bite."
+    },
+    {
+      "name": "Conformance Self-Test",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/rylnwp",
+      "summary": "Self-test your agent-authority evidence."
+    },
+    {
+      "name": "Weak-Party Bundle",
+      "price_aud": 149,
+      "url": "https://krnt.gumroad.com/l/biyice",
+      "summary": "The core weak-party evidence packs in one bundle."
+    },
+    {
+      "name": "Label-Stripped Who-Pays",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/mtvnm",
+      "summary": "Creator provenance challenge evidence."
+    },
+    {
+      "name": "Deadline Action Receipt",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/jnypad",
+      "summary": "Prove you moved before the deadline."
+    },
+    {
+      "name": "Clause 10A Ready Pack",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/usdeid",
+      "summary": "Agent identity, permission and challenge receipts."
+    },
+    {
+      "name": "Revocation Receipt Kit",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/mymvm",
+      "summary": "Prove you said stop."
+    },
+    {
+      "name": "MY TERMS",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/wbzgc",
+      "summary": "Your counter-terms, recorded and provable."
+    },
+    {
+      "name": "Uncertain-Outcome Reconciliation",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/hrypdc",
+      "summary": "Reconcile uncertain agent outcomes with evidence."
+    },
+    {
+      "name": "Signed Is Not Complete",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/wqlnwt",
+      "summary": "Completeness evidence for signed agent records."
+    },
+    {
+      "name": "The $100 Cap",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/etkzzx",
+      "summary": "Who-pays evidence when maker liability is capped."
+    },
+    {
+      "name": "Agent Chargeback Evidence Pack",
+      "price_aud": 99,
+      "url": "https://krnt.gumroad.com/l/oyzkzr",
+      "summary": "Dispute evidence for agent orders. Sample run: 87.5% DISPUTE-EVIDENCE-STRONG."
+    },
+    {
+      "name": "Treasury Q6 Answer Pack",
+      "price_aud": 99,
+      "url": "https://krnt.gumroad.com/l/nuxrrb",
+      "summary": "Authorisation, consent, liability and redress evidence. Sample run: 77.8% Q6-EVIDENCE-STRONG."
+    },
+    {
+      "name": "Evidence Library",
+      "price_aud": 149,
+      "url": "https://krnt.gumroad.com/l/trwdwnt",
+      "summary": "The evidence-pack library in one purchase."
+    },
+    {
+      "name": "Aggregate Purse",
+      "price_aud": 99,
+      "url": "https://krnt.gumroad.com/l/lcyzr",
+      "summary": "Aggregate spend-limit evidence for agents."
+    },
+    {
+      "name": "Cobot Freedom",
+      "price_aud": 99,
+      "url": "https://krnt.gumroad.com/l/hiyvby",
+      "summary": "Dropout and human-final-word evidence."
+    },
+    {
+      "name": "Terms-Diff Risk Score",
+      "price_aud": 99,
+      "url": "https://krnt.gumroad.com/l/yfqbzb",
+      "summary": "Score what changed in terms, and what it risks."
+    },
+    {
+      "name": "Deemed-Refused",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/yvuwwe",
+      "summary": "Evidence when refusal is deemed, not stated."
+    },
+    {
+      "name": "Anti-Token",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/twagax",
+      "summary": "Authority evidence that is not just a token."
+    },
+    {
+      "name": "Consent Context Passport",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/oddttc",
+      "summary": "Consent context an agent can carry and prove."
+    },
+    {
+      "name": "Licence-State Exit Receipt",
+      "price_aud": 49,
+      "url": "https://krnt.gumroad.com/l/puakk",
+      "summary": "Record your content and licence state before terms change."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Smithery listing config for KRNTOX Agent Honey.
+# NOTE: one Dec 2026 source reports Smithery moved local servers to MCPB
+# bundles and smithery.yaml/commandFunction is legacy — verify against
+# current Smithery docs before submitting. No config or secrets needed:
+# the server runs locally over stdio with no API key.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    (config) => ({ command: 'uvx', args: ['krntox-agent-honey'] })

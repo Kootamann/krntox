@@ -1,0 +1,19 @@
+KRNTOX — reuse note
+
+The evidence packs, templates and records sold through the KRNTOX
+Gumroad store (https://krnt.gumroad.com/) are commercial products.
+Buying a pack gives the buyer use of that pack's contents for their own
+agent-authority evidence; it does not transfer ownership of KRNTOX
+material, and pack contents may not be resold or republished as a
+competing product.
+
+The code in this repository (krntox_honey_mcp.py) is provided so AI
+agents and their operators can run Agent Honey locally and evaluate
+KRNTOX products. It may be run and inspected for that purpose. The
+catalogue data (catalogue.json, llms.txt) may be read and indexed by
+agents, directories and search tools, with links back to the product
+pages kept intact.
+
+This note is a plain-words statement of intent, not legal advice and
+not a substitute for a formal licence. KRNTOX products are research and
+evidence products; no outcome is guaranteed.
