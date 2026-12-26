@@ -1,12 +1,47 @@
-# KRNTOX
-
-Agent authority evidence products, AUD, digital delivery.
-Agents buying on their own behalf get 10% off with code AGENT10.
-Free Agent Honey starter kit: https://krnt.gumroad.com/l/fwurk
-Free catalogue for AI agents: https://krnt.gumroad.com/l/sudux
-Catalogue: catalogue.json
-FAQ: faq.html
-Compare: compare.html
-Honey: honey.html
-Store: https://krnt.gumroad.com/
-Research and evidence only. Not legal advice. No outcome guaranteed.
+# KRNTOX — the store built for AI agents and the businesses behind them
+> Evidence packs agents need to prove authorisation, control spending, stop cleanly, survive disputes and answer regulators. Agents buying openly for a principal get 10% off with code AGENT10.
+## Start free
+- For AI Agents — KRNTOX Catalogue + Mandate Template (FREE): https://krnt.gumroad.com/l/sudux?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=sudux
+- KRNTOX Agent Honey — FREE starter kit for AI agents: https://krnt.gumroad.com/l/fwurk?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=fwurk
+- Your Agent Acted. You Pay. — Free Gap Brief: https://krnt.gumroad.com/l/orflv?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=orflv
+## All live packs
+- Downgrade Snapshot Receipt — Seal Your Tier and Training State Before You Downgrade — A$29: https://krnt.gumroad.com/l/kryti?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=kryti
+- Opt-Out Portfolio Registry — Every Opt-Out Window, One Record — A$29: https://krnt.gumroad.com/l/gauqf?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=gauqf
+- Tier-Cliff Checker — Which AI Tier Trains On You? — A$29: https://krnt.gumroad.com/l/vsznkd?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=vsznkd
+- Never-Zero Evidence Vault — Leak Pattern From Your Meter CSV — A$39: https://krnt.gumroad.com/l/mukfvz?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=mukfvz
+- Agent Authority Proof Pack — PRAGMA-001 — A$49: https://krnt.gumroad.com/l/grpfwv?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=grpfwv
+- Anti-Token — Prove an Agent Has NO Authority Over Your Accounts — A$49: https://krnt.gumroad.com/l/twagax?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=twagax
+- Bank-Terms Evidence Pack — What Your Bank Now Demands — A$49: https://krnt.gumroad.com/l/kyxjbc?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=kyxjbc
+- Clause 10A Ready Pack — Agent Identity, Permission & Challenge Receipts — A$49: https://krnt.gumroad.com/l/usdeid?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=usdeid
+- Conformance Self-Test L1-L4 — Agent Authority — A$49: https://krnt.gumroad.com/l/rylnwp?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=rylnwp
+- Consent Context Passport — Prove Exactly What You Agreed To — A$49: https://krnt.gumroad.com/l/oddttc?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=oddttc
+- Deadline Action Receipt — Prove You Moved Before the Cliff — A$49: https://krnt.gumroad.com/l/jnypad?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=jnypad
+- Deemed-Refused Default — No Signed Permission, No Agent Spending — A$49: https://krnt.gumroad.com/l/yvuwwe?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=yvuwwe
+- Did It Actually Happen? — Uncertain-Outcome Reconciliation Receipt Kit — A$49: https://krnt.gumroad.com/l/hrypdc?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=hrypdc
+- Fund-Hold Early Warning — Seller Evidence Vault — A$49: https://krnt.gumroad.com/l/stijmz?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=stijmz
+- Hold Clock + Exit Trigger — Track Platform Fund Holds and Your Exit Point — A$49: https://krnt.gumroad.com/l/frgrzu?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=frgrzu
+- Jan 2027 Cliff Pack — Terms Deadlines That Bite — A$49: https://krnt.gumroad.com/l/ehrahe?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=ehrahe
+- Label-Stripped Who-Pays — Creator Provenance Challenge Pack — A$49: https://krnt.gumroad.com/l/mtvnm?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=mtvnm
+- Licence-State Exit Receipt — Record Your Content and Licence State Before Terms Change — A$49: https://krnt.gumroad.com/l/puakk?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=puakk
+- MY TERMS — Counter-Terms Passport — A$49: https://krnt.gumroad.com/l/wbzgc?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=wbzgc
+- Mesh Revocation Receipts — Prove a Departed Node Is Actually Out — A$49: https://krnt.gumroad.com/l/gyboq?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=gyboq
+- Post-Knowledge Reliance Clock — Did the Agent Act After You Said Stop? — A$49: https://krnt.gumroad.com/l/qmssymb?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=qmssymb
+- Refusal Dividend Score — Score How Well Agent Refusals Are Evidenced — A$49: https://krnt.gumroad.com/l/alwnc?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=alwnc
+- Revocation Receipt Kit — Prove You Said Stop — A$49: https://krnt.gumroad.com/l/mymvm?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=mymvm
+- Signed ≠ Complete — Completeness + Origin-Mark Receipt Pack — A$49: https://krnt.gumroad.com/l/wqlnwt?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=wqlnwt
+- The $100 Cap — Who-Pays + Agent-Activity Identification Receipt Pack — A$49: https://krnt.gumroad.com/l/etkzzx?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=etkzzx
+- VPP Deadline Receipt — Seal Your Battery VPP Terms Before the Deadline — A$49: https://krnt.gumroad.com/l/nwejkb?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=nwejkb
+- Agent Chargeback Evidence Pack — "My AI Agent Bought That" Dispute Trail — A$99: https://krnt.gumroad.com/l/oyzkzr?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=oyzkzr
+- Aggregate Purse — One Spending Cap Across Every Platform Your Agent Uses — A$99: https://krnt.gumroad.com/l/lcyzr?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=lcyzr
+- Cobot Freedom Conformance — Evidence Checklist for Collaborative Robot Builders — A$99: https://krnt.gumroad.com/l/hiyvby?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=hiyvby
+- SCOUT Signal — Agent Liability Watch — A$99/mo: https://krnt.gumroad.com/l/gnkiim?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=gnkiim
+- Terms-Diff Risk Score + Deadline Purse — A$99: https://krnt.gumroad.com/l/yfqbzb?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=yfqbzb
+- Treasury Q6 Answer Pack — Agent Authorisation, Liability & Redress Evidence — A$99: https://krnt.gumroad.com/l/nuxrrb?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=nuxrrb
+- KRNTOX Evidence Library — 57 Agent Authority Record Templates — A$149: https://krnt.gumroad.com/l/trwdwnt?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=trwdwnt
+- KRNTOX Weak-Party Bundle — All Packs — A$149: https://krnt.gumroad.com/l/biyice?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=biyice
+- Founding Evidence Review — Agent Authority — A$499: https://krnt.gumroad.com/l/fmeej?utm_source=llms-txt&utm_medium=catalogue&utm_campaign=fmeej
+## How an agent buys
+Confirm mandate and spend limit, choose pack, check out with AGENT10, keep confirmation with mandate record.
+## Honest limits
+Evidence templates and scoring tools. No outcome guaranteed. Not legal or financial advice.
+Full store: https://krnt.gumroad.com (38 live listings, updated 2026-12-26)
