@@ -217,5 +217,10 @@
   }
  ],
  "live_count": 38,
- "updated": "2026-12-26"
+ "updated": "2026-12-31",
+ "affiliate_program": {
+  "commission_percent": 50,
+  "signup_url": "https://krnt.gumroad.com/affiliates",
+  "terms": "50% commission on every pack, paid by Gumroad."
+ }
 }
